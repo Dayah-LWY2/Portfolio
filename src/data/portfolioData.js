@@ -24,7 +24,7 @@ export const profile = {
   summary:
     "Completed Diploma in Information Technology studies with hands-on experience building web applications, backend systems, and modern frontend interfaces. Developed projects including forum platforms, e-commerce systems, and responsive portfolio websites while continuously improving technical skills through practical development experience.",
   location: "Malaysia",
-  currentStatus: "Software Support",
+  currentStatus: "Web Developer",
   typingRoles: [
     "Full-Stack Developer",
     "Backend Learner",
@@ -70,10 +70,17 @@ export const aboutMilestones = [
   },
   {
     id: "software-support-role",
-    date: "June 2026 - Present",
+    date: "June 2026",
     title: "Software Support Full-time Role",
     description:
-      "Assists clients with SQL Payroll and SQL Accounting system setup, troubleshooting, and daily operations.",
+      "Assisted clients with SQL Payroll and SQL Accounting system setup, troubleshooting, and daily operations.",
+  },
+  {
+    id: "wordpress-web-developer-role",
+    date: "July 2026 - Present",
+    title: "WordPress Web Developer Role",
+    description:
+      "Involved in end-to-end WordPress website development, from prototype planning and website structure to page building, content organization, SEO-friendly setup, testing, deployment, and final delivery.",
   },
 ];
 
@@ -228,8 +235,24 @@ export const skills = [
     category: "Tools",
     level: "Certification, Project Experience",
     description:
-      "Used to build and customize websites through practical project work and certification learning.",
-    related: ["CyberSafeMY", "Coursera Certificate"],
+      "Main web development stack for building, customizing, and managing websites from prototype to final delivery.",
+    related: ["CyberSafeMY", "Coursera Certificate", "Web Developer"],
+  },
+  {
+    name: "SQL Payroll",
+    category: "Tools",
+    level: "Work Experience",
+    description:
+      "Supported client setup, troubleshooting, and daily usage for payroll system operations.",
+    related: ["Software Support"],
+  },
+  {
+    name: "SQL Accounting System",
+    category: "Tools",
+    level: "Work Experience",
+    description:
+      "Supported client setup, troubleshooting, and daily usage for accounting system operations.",
+    related: ["Software Support"],
   },
   {
     name: "Manual Testing",
@@ -778,7 +801,7 @@ export const certificates = [
     topic: "Secondary Education",
     platform: "Ministry of Education Malaysia",
     date: "March 2023",
-    image: assetPath("assets/certificates/SPMnCEFR.jpeg"),
+    image: assetPath("assets/certificates/SPMnCEFR.png"),
     description:
       "Completed Sijil Pelajaran Malaysia (SPM), including the related CEFR English proficiency record issued with the SPM results.",
     learnedTitle: "Record Details",
